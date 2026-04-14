@@ -7,7 +7,7 @@ description = "Compress n-triple datasets and generate SPARQL update DATA querie
 
 [dependencies]
 clap = { version = "3.2.16", features = ["derive"] }
-rand = { version = "0.8.5", features = ["small_rng"] }
+rand = { version = "0.9.3", features = ["small_rng"] }
 ahash = { version = "0.8.11", default-features = false } # do not enable std feature as hashes will be different between program executions
 walkdir = "2.3.2"
 memory_mapped = { git = "https://github.com/Clueliss/memory-mapped", rev = "66f0dfb" }
